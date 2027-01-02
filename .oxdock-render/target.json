@@ -1,0 +1,19 @@
+{
+  "targets": [
+    {
+      "name": "profile-readme",
+      "out": "README.md",
+      "values": ".oxdock-render/values.json",
+      "template": ".oxdock-render/README.md.tmpl",
+      "fragments": {
+        "sections": [
+          "fragments/dashboard/languages.md"
+        ],
+        "data": [
+          "fragments/dashboard/releases.md",
+          "fragments/dashboard/footer.md"
+        ]
+      }
+    }
+  ]
+}
